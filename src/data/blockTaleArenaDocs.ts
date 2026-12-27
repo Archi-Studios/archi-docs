@@ -3,17 +3,17 @@ import { DocPage } from './types';
 export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
   {
     slug: 'arena-overview',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'swords',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Overview & Features',
       description: 'Ranked 1v1 matchmaking with Modern RPG Dialog & Classic Chest UIs, animated 3D classes & ELO crests, Split VS intros, live Bossbar HUD, and 1.21.4–26.x support.',
       blocks: [
         {
           type: 'p',
-          text: '**BlockTaleArena** is a competitive **1v1 Ranked Arena & Duels** plugin engineered for **Paper, Leaf, and Folia `26.2+`**, seamlessly supporting **Minecraft `1.21.4 – 26.x`** clients side by side. It pairs a custom **Modern RPG Dialog Hub (`1.21.6–26.x`)** featuring live full-body skins, sortable rankings (`RATING`, `WINS`, `WIN %`, `STREAK`), and animated 3D `.bbmodel` heroes & rank crests with a **Classic Textured Chest Menu (`1.21.4–26.x`)**, cinematic Diamond-Wipe + Blue/Red Split VS overlays, signature right-click combat skills, and a custom Bossbar HUD.',
+          text: '**ArchiArena** is a competitive **1v1 Ranked Arena & Duels** plugin engineered for **Paper, Leaf, and Folia `26.2+`**, seamlessly supporting **Minecraft `1.21.4 – 26.x`** clients side by side. It pairs a custom **Modern RPG Dialog Hub (`1.21.6–26.x`)** featuring live full-body skins, sortable rankings (`RATING`, `WINS`, `WIN %`, `STREAK`), and animated 3D `.bbmodel` heroes & rank crests with a **Classic Textured Chest Menu (`1.21.4–26.x`)**, cinematic Diamond-Wipe + Blue/Red Split VS overlays, signature right-click combat skills, and a custom Bossbar HUD.',
         },
         {
           type: 'heading',
@@ -122,13 +122,13 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Genel Bakış & Özellikler',
       description: 'Modern RPG Dialog & Klasik Sandık arayüzleri, animasyonlu 3D sınıf ve lig modelleri, Split VS karşılaşmaları, canlı Bossbar HUD ve 1.21.4–26.x desteği.',
       blocks: [
         {
           type: 'p',
-          text: '**BlockTaleArena**, **Paper, Leaf ve Folia `26.2+`** sunucuları için geliştirilmiş, **Minecraft `1.21.4 – 26.x`** istemcileri aynı kuyrukta sorunsuz eşleştiren eksiksiz bir **1v1 Dereceli Arena ve Düello** eklentisidir. `1.21.6–26.x` istemcilerde tam gövdeli canlı oyuncu skini, sıralama sekmeleri (`RATING`, `WINS`, `WIN %`, `STREAK`) ve 3D `.bbmodel` sınıf/lig modelleri sunan **Modern RPG Dialog Hub**; `1.21.4–26.x` istemcilerde ise **Klasik Koyu Sandık Menüsü**, elmas silme geçişi, Mavi/Kırmızı Split VS ekranı, sınıfa özel aktif yetenekler ve özel Bossbar HUD ile çalışır.',
+          text: '**ArchiArena**, **Paper, Leaf ve Folia `26.2+`** sunucuları için geliştirilmiş, **Minecraft `1.21.4 – 26.x`** istemcileri aynı kuyrukta sorunsuz eşleştiren eksiksiz bir **1v1 Dereceli Arena ve Düello** eklentisidir. `1.21.6–26.x` istemcilerde tam gövdeli canlı oyuncu skini, sıralama sekmeleri (`RATING`, `WINS`, `WIN %`, `STREAK`) ve 3D `.bbmodel` sınıf/lig modelleri sunan **Modern RPG Dialog Hub**; `1.21.4–26.x` istemcilerde ise **Klasik Koyu Sandık Menüsü**, elmas silme geçişi, Mavi/Kırmızı Split VS ekranı, sınıfa özel aktif yetenekler ve özel Bossbar HUD ile çalışır.',
         },
         {
           type: 'heading',
@@ -239,20 +239,20 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
   },
   {
     slug: 'arena-install',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'download',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Installation & Arena Setup',
-      description: 'Install BlockTaleArena, configure Resource Pack hosting or Nexo/ItemsAdder, and create arenas in 60 seconds.',
+      description: 'Install ArchiArena, configure Resource Pack hosting or Nexo/ItemsAdder, and create arenas in 60 seconds.',
       blocks: [
         {
           type: 'steps',
           items: [
             {
               title: 'Install the JAR & Boot Server',
-              body: 'Place `BlockTaleArena-1.0.0.jar` into `plugins/` (Paper, Leaf, or Folia `26.2+` on Java `21+`) and start your server to generate `config.yml`, `ranks.yml`, `classes.yml`, `menus.yml`, `messages-en.yml`, and `messages-tr.yml`.',
+              body: 'Place `ArchiArena-1.0.0.jar` into `plugins/` (Paper, Leaf, or Folia `26.2+` on Java `21+`) and start your server to generate `config.yml`, `ranks.yml`, `classes.yml`, `menus.yml`, `messages-en.yml`, and `messages-tr.yml`.',
             },
             {
               title: 'Configure Resource Pack Delivery',
@@ -297,16 +297,16 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Kurulum & Arena Oluşturma',
-      description: 'BlockTaleArena kurulumunu yapın, Resource Pack veya Nexo/ItemsAdder bağlantısını bağlayın ve 1 dakikada ilk arenanızı oluşturun.',
+      description: 'ArchiArena kurulumunu yapın, Resource Pack veya Nexo/ItemsAdder bağlantısını bağlayın ve 1 dakikada ilk arenanızı oluşturun.',
       blocks: [
         {
           type: 'steps',
           items: [
             {
               title: 'JAR Dosyasını Yükleyin & Sunucuyu Başlatın',
-              body: '`BlockTaleArena-1.0.0.jar` dosyasını `plugins/` klasörüne atın (Paper / Leaf / Folia `26.2+`, Java `21+`) ve sunucuyu başlatıp `config.yml`, `ranks.yml`, `classes.yml`, `menus.yml` ve dil dosyalarının oluşmasını bekleyin.',
+              body: '`ArchiArena-1.0.0.jar` dosyasını `plugins/` klasörüne atın (Paper / Leaf / Folia `26.2+`, Java `21+`) ve sunucuyu başlatıp `config.yml`, `ranks.yml`, `classes.yml`, `menus.yml` ve dil dosyalarının oluşmasını bekleyin.',
             },
             {
               title: 'Resource Pack Sunucusunu veya Nexo/IA Ayarlayın',
@@ -353,11 +353,11 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
   },
   {
     slug: 'arena-commands',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'terminal',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Commands & Permissions',
       description: 'Complete list of player commands, aliases, direct duel invitations, admin utilities, and permission nodes.',
       blocks: [
@@ -371,22 +371,22 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
           type: 'table',
           headers: ['Command', 'Aliases', 'Permission', 'Description'],
           rows: [
-            ['`/arena`', '`/ranked`, `/1v1`, `/arenas`, `/kuyruk`', '`blocktalearena.use`', 'Open the Ranked 1v1 Arena Hub'],
-            ['`/arena queue`', '`/arena join`, `/arena play`', '`blocktalearena.use`', 'Join Ranked 1v1 matchmaking queue'],
-            ['`/arena leave`', '`/arena quit`, `/arena exit`', '`blocktalearena.use`', 'Leave matchmaking queue, exit spectate, or forfeit match'],
-            ['`/arena classes`', '`/arena class`, `/arena kit`', '`blocktalearena.use`', 'Open the 3D Class Showcase selector'],
-            ['`/arena ranks`', '`/arena rank`, `/arena elo`, `/arena lig`', '`blocktalearena.use`', 'Open the 8-tier ELO Ladder & Rewards menu'],
-            ['`/arena mode [dialog|classic]`', '`/arena ui`, `/arena mod`', '`blocktalearena.use`', 'Switch between Modern RPG Dialog & Classic Chest UI'],
-            ['`/arena spectate [player]`', '`/arena spec`', '`blocktalearena.spectate`', 'Spectate a running match'],
-            ['`/arena pack [send]`', '—', '`blocktalearena.use`', 'Request or reapply the BlockTaleArena pack'],
-            ['`/duel <player|accept|decline> [class]`', '`/duello`, `/vs`', '`blocktalearena.use`', 'Send, accept, or decline unranked 1v1 duels'],
+            ['`/arena`', '`/ranked`, `/1v1`, `/arenas`, `/kuyruk`', '`archiarena.use`', 'Open the Ranked 1v1 Arena Hub'],
+            ['`/arena queue`', '`/arena join`, `/arena play`', '`archiarena.use`', 'Join Ranked 1v1 matchmaking queue'],
+            ['`/arena leave`', '`/arena quit`, `/arena exit`', '`archiarena.use`', 'Leave matchmaking queue, exit spectate, or forfeit match'],
+            ['`/arena classes`', '`/arena class`, `/arena kit`', '`archiarena.use`', 'Open the 3D Class Showcase selector'],
+            ['`/arena ranks`', '`/arena rank`, `/arena elo`, `/arena lig`', '`archiarena.use`', 'Open the 8-tier ELO Ladder & Rewards menu'],
+            ['`/arena mode [dialog|classic]`', '`/arena ui`, `/arena mod`', '`archiarena.use`', 'Switch between Modern RPG Dialog & Classic Chest UI'],
+            ['`/arena spectate [player]`', '`/arena spec`', '`archiarena.spectate`', 'Spectate a running match'],
+            ['`/arena pack [send]`', '—', '`archiarena.use`', 'Request or reapply the ArchiArena pack'],
+            ['`/duel <player|accept|decline> [class]`', '`/duello`, `/vs`', '`archiarena.use`', 'Send, accept, or decline unranked 1v1 duels'],
           ],
         },
         {
           type: 'heading',
           id: 'admin-commands',
           level: 2,
-          text: 'Admin Commands (`blocktalearena.admin`)',
+          text: 'Admin Commands (`archiarena.admin`)',
         },
         {
           type: 'table',
@@ -410,7 +410,7 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Komutlar & Yetkiler',
       description: 'Tüm oyuncu komutları, takma adlar (aliases), düello davetleri, admin yönetim araçları ve yetki düğümleri.',
       blocks: [
@@ -424,22 +424,22 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
           type: 'table',
           headers: ['Komut', 'Kısayollar (Aliases)', 'Yetki', 'Açıklama'],
           rows: [
-            ['`/arena`', '`/ranked`, `/1v1`, `/arenas`, `/kuyruk`', '`blocktalearena.use`', 'Ana Dereceli 1v1 Hub menüsünü açar'],
-            ['`/arena queue`', '`/arena join`, `/arena play`', '`blocktalearena.use`', 'Dereceli 1v1 eşleştirme sırasına katılır'],
-            ['`/arena leave`', '`/arena quit`, `/arena exit`', '`blocktalearena.use`', 'Sıradan çıkar, izlemeden ayrılır veya maçtan çekilir'],
-            ['`/arena classes`', '`/arena class`, `/arena kit`', '`blocktalearena.use`', '3D animasyonlu Sınıf Vitrini menüsünü açar'],
-            ['`/arena ranks`', '`/arena rank`, `/arena elo`, `/arena lig`', '`blocktalearena.use`', '8 kademeli ELO Lig & Ödül menüsünü açar'],
-            ['`/arena mode [dialog|classic]`', '`/arena ui`, `/arena mod`', '`blocktalearena.use`', 'Modern RPG Menü ve Klasik Sandık Menüsü arasında geçer'],
-            ['`/arena spectate [oyuncu]`', '`/arena spec`', '`blocktalearena.spectate`', 'Devam eden canlı maçı izler'],
-            ['`/arena pack [send]`', '—', '`blocktalearena.use`', 'Resource pack paketini oyuncuya tekrar gönderir'],
-            ['`/duel <oyuncu|accept|decline> [sınıf]`', '`/duello`, `/vs`', '`blocktalearena.use`', 'Derecesiz özel 1v1 düello daveti gönderir veya yanıtlar'],
+            ['`/arena`', '`/ranked`, `/1v1`, `/arenas`, `/kuyruk`', '`archiarena.use`', 'Ana Dereceli 1v1 Hub menüsünü açar'],
+            ['`/arena queue`', '`/arena join`, `/arena play`', '`archiarena.use`', 'Dereceli 1v1 eşleştirme sırasına katılır'],
+            ['`/arena leave`', '`/arena quit`, `/arena exit`', '`archiarena.use`', 'Sıradan çıkar, izlemeden ayrılır veya maçtan çekilir'],
+            ['`/arena classes`', '`/arena class`, `/arena kit`', '`archiarena.use`', '3D animasyonlu Sınıf Vitrini menüsünü açar'],
+            ['`/arena ranks`', '`/arena rank`, `/arena elo`, `/arena lig`', '`archiarena.use`', '8 kademeli ELO Lig & Ödül menüsünü açar'],
+            ['`/arena mode [dialog|classic]`', '`/arena ui`, `/arena mod`', '`archiarena.use`', 'Modern RPG Menü ve Klasik Sandık Menüsü arasında geçer'],
+            ['`/arena spectate [oyuncu]`', '`/arena spec`', '`archiarena.spectate`', 'Devam eden canlı maçı izler'],
+            ['`/arena pack [send]`', '—', '`archiarena.use`', 'Resource pack paketini oyuncuya tekrar gönderir'],
+            ['`/duel <oyuncu|accept|decline> [sınıf]`', '`/duello`, `/vs`', '`archiarena.use`', 'Derecesiz özel 1v1 düello daveti gönderir veya yanıtlar'],
           ],
         },
         {
           type: 'heading',
           id: 'admin-commands',
           level: 2,
-          text: 'Admin Komutları (`blocktalearena.admin`)',
+          text: 'Admin Komutları (`archiarena.admin`)',
         },
         {
           type: 'table',
@@ -465,17 +465,17 @@ export const BLOCK_TALE_ARENA_DOCS: DocPage[] = [
   },
   {
     slug: 'arena-config',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'settings',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Configuration (config.yml)',
       description: 'Reference for config.yml covering language selection, SQLite/MySQL storage, ELO K-factor, reward commands, and Redis scaling.',
       blocks: [
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/config.yml',
+          filename: 'plugins/ArchiArena/config.yml',
           lang: 'yaml',
           code: `language: en
 
@@ -483,11 +483,11 @@ storage:
   type: json # json | sqlite | mysql
   migrate-from-json: true
   sqlite:
-    file: "blocktalearena.db"
+    file: "archiarena.db"
   mysql:
     host: "127.0.0.1"
     port: 3306
-    database: "blocktalearena"
+    database: "archiarena"
     username: "root"
     password: ""
     use-ssl: false
@@ -546,13 +546,13 @@ rewards:
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Yapılandırma (config.yml)',
       description: 'Dil seçimi, SQLite/MySQL depolama, ELO eşleştirme ayarları, kazanma/kaybetme ödül komutları ve Redis ayarları.',
       blocks: [
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/config.yml',
+          filename: 'plugins/ArchiArena/config.yml',
           lang: 'yaml',
           code: `language: tr
 
@@ -560,11 +560,11 @@ storage:
   type: json # json | sqlite | mysql
   migrate-from-json: true
   sqlite:
-    file: "blocktalearena.db"
+    file: "archiarena.db"
   mysql:
     host: "127.0.0.1"
     port: 3306
-    database: "blocktalearena"
+    database: "archiarena"
     username: "root"
     password: ""
     use-ssl: false
@@ -625,11 +625,11 @@ rewards:
   },
   {
     slug: 'arena-customization',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'layout',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Editing Ranks, Classes, Menus & Locales',
       description: 'Customize every customer-facing detail from ranks.yml, classes.yml, menus.yml, and custom messages-<lang>.yml files—without touching Java.',
       blocks: [
@@ -645,7 +645,7 @@ rewards:
         },
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/ranks.yml',
+          filename: 'plugins/ArchiArena/ranks.yml',
           lang: 'yaml',
           code: `ranks:
   gold:
@@ -681,11 +681,11 @@ rewards:
         },
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/menus.yml',
+          filename: 'plugins/ArchiArena/menus.yml',
           lang: 'yaml',
           code: `titles:
-  dialog-hub: "&6&lBlockTaleArena"
-  dialog-hub-tr: "&6&lBlockTaleArena · 1v1"
+  dialog-hub: "&6&lArchiArena"
+  dialog-hub-tr: "&6&lArchiArena · 1v1"
   dialog-classes: "&6&lArena Classes · Showcase"
   dialog-classes-tr: "&6&lArena Siniflari · Vitrin"
   dialog-ranks: "&6&lArena · Ranked Tiers"
@@ -726,7 +726,7 @@ chest:
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Lig, Sınıf, Menü & Dil Düzenleme',
       description: 'Koda dokunmadan ranks.yml, classes.yml, menus.yml ve özel messages-<dil>.yml dosyalarıyla tüm sunucu deneyimini özelleştirin.',
       blocks: [
@@ -742,7 +742,7 @@ chest:
         },
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/ranks.yml',
+          filename: 'plugins/ArchiArena/ranks.yml',
           lang: 'yaml',
           code: `ranks:
   gold:
@@ -778,11 +778,11 @@ chest:
         },
         {
           type: 'code',
-          filename: 'plugins/BlockTaleArena/menus.yml',
+          filename: 'plugins/ArchiArena/menus.yml',
           lang: 'yaml',
           code: `titles:
-  dialog-hub: "&6&lBlockTaleArena"
-  dialog-hub-tr: "&6&lBlockTaleArena · 1v1"
+  dialog-hub: "&6&lArchiArena"
+  dialog-hub-tr: "&6&lArchiArena · 1v1"
   dialog-classes: "&6&lArena Siniflari · Vitrin"
   dialog-ranks: "&6&lArena · ELO Ligleri"
   chest-hub: "&8Arena · Dereceli 1v1"
@@ -820,13 +820,13 @@ chest:
   },
   {
     slug: 'arena-resource-pack',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'package',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Resource Pack & Nexo/ItemsAdder Export',
-      description: 'How BlockTaleArena delivers modern 26.2 vs 1.21.4 legacy packs automatically and exports 1-click assets for Nexo & ItemsAdder.',
+      description: 'How ArchiArena delivers modern 26.2 vs 1.21.4 legacy packs automatically and exports 1-click assets for Nexo & ItemsAdder.',
       blocks: [
         {
           type: 'heading',
@@ -838,10 +838,10 @@ chest:
           type: 'table',
           headers: ['Pack ZIP', 'Client Version & Locale', 'HTTP Endpoint'],
           rows: [
-            ['`BlockTaleArena-pack-26.2.zip`', '`1.21.9+` / `26.2` (EN)', '`/pack-modern.zip` (`language: en`)'],
-            ['`BlockTaleArena-pack-26.2-tr.zip`', '`1.21.9+` / `26.2` (TR)', '`/pack-modern.zip` (`language: tr`)'],
-            ['`BlockTaleArena-pack-legacy.zip`', '`1.21.4` – `1.21.8` (EN)', '`/pack-legacy.zip` (`language: en`)'],
-            ['`BlockTaleArena-pack-legacy-tr.zip`', '`1.21.4` – `1.21.8` (TR)', '`/pack-legacy.zip` (`language: tr`)'],
+            ['`ArchiArena-pack-26.2.zip`', '`1.21.9+` / `26.2` (EN)', '`/pack-modern.zip` (`language: en`)'],
+            ['`ArchiArena-pack-26.2-tr.zip`', '`1.21.9+` / `26.2` (TR)', '`/pack-modern.zip` (`language: tr`)'],
+            ['`ArchiArena-pack-legacy.zip`', '`1.21.4` – `1.21.8` (EN)', '`/pack-legacy.zip` (`language: en`)'],
+            ['`ArchiArena-pack-legacy-tr.zip`', '`1.21.4` – `1.21.8` (TR)', '`/pack-legacy.zip` (`language: tr`)'],
           ],
         },
         {
@@ -855,7 +855,7 @@ chest:
           items: [
             {
               title: 'Export Integration Folder',
-              body: 'Run `/arena pack export nexo` or `/arena pack export itemsadder` from console or in-game. Assets and YAML configs generate cleanly inside `plugins/BlockTaleArena/exports/`.',
+              body: 'Run `/arena pack export nexo` or `/arena pack export itemsadder` from console or in-game. Assets and YAML configs generate cleanly inside `plugins/ArchiArena/exports/`.',
             },
             {
               title: 'Enable External Pack Mode',
@@ -866,7 +866,7 @@ chest:
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'Resource Pack & Nexo/ItemsAdder Aktarımı',
       description: 'Modern 26.2 ve 1.21.4 istemcilerine otomatik paket dağıtımı ile tek komutla Nexo / ItemsAdder birleştirme rehberi.',
       blocks: [
@@ -880,10 +880,10 @@ chest:
           type: 'table',
           headers: ['Paket ZIP', 'İstemci Sürümü & Dil', 'Otomatik Sunum'],
           rows: [
-            ['`BlockTaleArena-pack-26.2.zip`', '`1.21.9+` / `26.2` (EN)', '`/pack-modern.zip` (`language: en`)'],
-            ['`BlockTaleArena-pack-26.2-tr.zip`', '`1.21.9+` / `26.2` (TR)', '`/pack-modern.zip` (`language: tr`)'],
-            ['`BlockTaleArena-pack-legacy.zip`', '`1.21.4` – `1.21.8` (EN)', '`/pack-legacy.zip` (`language: en`)'],
-            ['`BlockTaleArena-pack-legacy-tr.zip`', '`1.21.4` – `1.21.8` (TR)', '`/pack-legacy.zip` (`language: tr`)'],
+            ['`ArchiArena-pack-26.2.zip`', '`1.21.9+` / `26.2` (EN)', '`/pack-modern.zip` (`language: en`)'],
+            ['`ArchiArena-pack-26.2-tr.zip`', '`1.21.9+` / `26.2` (TR)', '`/pack-modern.zip` (`language: tr`)'],
+            ['`ArchiArena-pack-legacy.zip`', '`1.21.4` – `1.21.8` (EN)', '`/pack-legacy.zip` (`language: en`)'],
+            ['`ArchiArena-pack-legacy-tr.zip`', '`1.21.4` – `1.21.8` (TR)', '`/pack-legacy.zip` (`language: tr`)'],
           ],
         },
         {
@@ -897,7 +897,7 @@ chest:
           items: [
             {
               title: 'Paket Dosyalarını Dışa Aktarın',
-              body: '`/arena pack export nexo` veya `/arena pack export itemsadder` komutunu çalıştırın; tüm fontlar, shader’lar, 3D model dokuları ve YAML tanımları `plugins/BlockTaleArena/exports/` altına çıkarılır.',
+              body: '`/arena pack export nexo` veya `/arena pack export itemsadder` komutunu çalıştırın; tüm fontlar, shader’lar, 3D model dokuları ve YAML tanımları `plugins/ArchiArena/exports/` altına çıkarılır.',
             },
             {
               title: 'Harici Paket Modunu Açın',
@@ -910,75 +910,75 @@ chest:
   },
   {
     slug: 'arena-placeholders',
-    resource: 'blocktalearena',
-    groupKey: 'blocktalearena',
+    resource: 'archiarena',
+    groupKey: 'archiarena',
     icon: 'sliders',
     en: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'PlaceholderAPI & Variables',
-      description: 'Every PlaceholderAPI tag under %blocktalearena_*% plus console reward command placeholders.',
+      description: 'Every PlaceholderAPI tag under %archiarena_*% plus console reward command placeholders.',
       blocks: [
         {
           type: 'heading',
           id: 'papi',
           level: 2,
-          text: 'PlaceholderAPI Expansion (`%blocktalearena_*%`)',
+          text: 'PlaceholderAPI Expansion (`%archiarena_*%`)',
         },
         {
           type: 'table',
           headers: ['Placeholder', 'Description', 'Example Output'],
           rows: [
-            ['`%blocktalearena_queue_size%`', 'Players currently searching 1v1 queue', '`4`'],
-            ['`%blocktalearena_active_matches%`', 'Live duels currently running', '`2`'],
-            ['`%blocktalearena_champion_name%`', '#1 Leaderboard champion username', '`cengiz1x`'],
-            ['`%blocktalearena_champion_rating%`', '#1 Leaderboard champion ELO rating', '`1542`'],
-            ['`%blocktalearena_rating%`', 'Player current ELO rating', '`1184`'],
-            ['`%blocktalearena_peak%`', 'Player highest peak ELO', '`1240`'],
-            ['`%blocktalearena_wins%` / `_losses%`', 'Total ranked wins / losses', '`18` / `5`'],
-            ['`%blocktalearena_win_rate%`', 'Win percentage (`%`)', '`78%`'],
-            ['`%blocktalearena_streak%` / `_best_streak%`', 'Current / best win streak', '`3` / `7`'],
-            ['`%blocktalearena_rank%`', 'Leaderboard position', '`#4`'],
-            ['`%blocktalearena_tier%` / `_tier_id%`', 'Division name (`Gold II`) or tier id (`gold`)', '`Gold II`'],
-            ['`%blocktalearena_tier_badge%`', 'Tier badge glyph for resource-pack HUDs', 'Glyph character'],
-            ['`%blocktalearena_class%`', 'Selected arena class ID', '`mender`'],
-            ['`%blocktalearena_coins%`', 'Internal arena coins balance', '`950`'],
-            ['`%blocktalearena_in_queue%` / `_in_match%`', 'Boolean status flags', '`true` / `false`'],
-            ['`%blocktalearena_ui_mode%`', 'Current UI preference', '`modern` / `classic`'],
+            ['`%archiarena_queue_size%`', 'Players currently searching 1v1 queue', '`4`'],
+            ['`%archiarena_active_matches%`', 'Live duels currently running', '`2`'],
+            ['`%archiarena_champion_name%`', '#1 Leaderboard champion username', '`cengiz1x`'],
+            ['`%archiarena_champion_rating%`', '#1 Leaderboard champion ELO rating', '`1542`'],
+            ['`%archiarena_rating%`', 'Player current ELO rating', '`1184`'],
+            ['`%archiarena_peak%`', 'Player highest peak ELO', '`1240`'],
+            ['`%archiarena_wins%` / `_losses%`', 'Total ranked wins / losses', '`18` / `5`'],
+            ['`%archiarena_win_rate%`', 'Win percentage (`%`)', '`78%`'],
+            ['`%archiarena_streak%` / `_best_streak%`', 'Current / best win streak', '`3` / `7`'],
+            ['`%archiarena_rank%`', 'Leaderboard position', '`#4`'],
+            ['`%archiarena_tier%` / `_tier_id%`', 'Division name (`Gold II`) or tier id (`gold`)', '`Gold II`'],
+            ['`%archiarena_tier_badge%`', 'Tier badge glyph for resource-pack HUDs', 'Glyph character'],
+            ['`%archiarena_class%`', 'Selected arena class ID', '`mender`'],
+            ['`%archiarena_coins%`', 'Internal arena coins balance', '`950`'],
+            ['`%archiarena_in_queue%` / `_in_match%`', 'Boolean status flags', '`true` / `false`'],
+            ['`%archiarena_ui_mode%`', 'Current UI preference', '`modern` / `classic`'],
           ],
         },
       ],
     },
     tr: {
-      eyebrow: 'BlockTaleArena',
+      eyebrow: 'ArchiArena',
       title: 'PlaceholderAPI & Değişkenler',
-      description: 'Tab, scoreboard ve hologramlarda kullanabileceğiniz tüm %blocktalearena_*% yer tutucuları.',
+      description: 'Tab, scoreboard ve hologramlarda kullanabileceğiniz tüm %archiarena_*% yer tutucuları.',
       blocks: [
         {
           type: 'heading',
           id: 'papi',
           level: 2,
-          text: 'PlaceholderAPI Değişkenleri (`%blocktalearena_*%`)',
+          text: 'PlaceholderAPI Değişkenleri (`%archiarena_*%`)',
         },
         {
           type: 'table',
           headers: ['Placeholder', 'Açıklama', 'Örnek Çıktı'],
           rows: [
-            ['`%blocktalearena_queue_size%`', 'Sırada rakip bekleyen oyuncu sayısı', '`4`'],
-            ['`%blocktalearena_active_matches%`', 'Anlık devam eden canlı düello sayısı', '`2`'],
-            ['`%blocktalearena_champion_name%`', 'Sıralama 1. oyuncusunun adı', '`cengiz1x`'],
-            ['`%blocktalearena_champion_rating%`', 'Sıralama 1. oyuncusunun ELO puanı', '`1542`'],
-            ['`%blocktalearena_rating%`', 'Oyuncunun güncel ELO puanı', '`1184`'],
-            ['`%blocktalearena_peak%`', 'Ulaşılan en yüksek ELO rekoru', '`1240`'],
-            ['`%blocktalearena_wins%` / `_losses%`', 'Toplam galibiyet / mağlubiyet sayısı', '`18` / `5`'],
-            ['`%blocktalearena_win_rate%`', 'Kazanma yüzdesi', '`78%`'],
-            ['`%blocktalearena_streak%` / `_best_streak%`', 'Mevcut / en iyi kazanma serisi', '`3` / `7`'],
-            ['`%blocktalearena_rank%`', 'Genel sıralama sırası', '`#4`'],
-            ['`%blocktalearena_tier%` / `_tier_id%`', 'Görünen lig (`Altin II`) veya kimlik (`gold`)', '`Altin II`'],
-            ['`%blocktalearena_tier_badge%`', 'HUD uyumlu lig rozeti karakteri', 'Rozet karakteri'],
-            ['`%blocktalearena_class%`', 'Seçili sınıf kimliği', '`mender`'],
-            ['`%blocktalearena_coins%`', 'Dahili arena coin bakiyesi', '`950`'],
-            ['`%blocktalearena_in_queue%` / `_in_match%`', 'Sırada veya maçta olma durumu', '`true` / `false`'],
-            ['`%blocktalearena_ui_mode%`', 'Seçili menü modu', '`modern` / `classic`'],
+            ['`%archiarena_queue_size%`', 'Sırada rakip bekleyen oyuncu sayısı', '`4`'],
+            ['`%archiarena_active_matches%`', 'Anlık devam eden canlı düello sayısı', '`2`'],
+            ['`%archiarena_champion_name%`', 'Sıralama 1. oyuncusunun adı', '`cengiz1x`'],
+            ['`%archiarena_champion_rating%`', 'Sıralama 1. oyuncusunun ELO puanı', '`1542`'],
+            ['`%archiarena_rating%`', 'Oyuncunun güncel ELO puanı', '`1184`'],
+            ['`%archiarena_peak%`', 'Ulaşılan en yüksek ELO rekoru', '`1240`'],
+            ['`%archiarena_wins%` / `_losses%`', 'Toplam galibiyet / mağlubiyet sayısı', '`18` / `5`'],
+            ['`%archiarena_win_rate%`', 'Kazanma yüzdesi', '`78%`'],
+            ['`%archiarena_streak%` / `_best_streak%`', 'Mevcut / en iyi kazanma serisi', '`3` / `7`'],
+            ['`%archiarena_rank%`', 'Genel sıralama sırası', '`#4`'],
+            ['`%archiarena_tier%` / `_tier_id%`', 'Görünen lig (`Altin II`) veya kimlik (`gold`)', '`Altin II`'],
+            ['`%archiarena_tier_badge%`', 'HUD uyumlu lig rozeti karakteri', 'Rozet karakteri'],
+            ['`%archiarena_class%`', 'Seçili sınıf kimliği', '`mender`'],
+            ['`%archiarena_coins%`', 'Dahili arena coin bakiyesi', '`950`'],
+            ['`%archiarena_in_queue%` / `_in_match%`', 'Sırada veya maçta olma durumu', '`true` / `false`'],
+            ['`%archiarena_ui_mode%`', 'Seçili menü modu', '`modern` / `classic`'],
           ],
         },
       ],

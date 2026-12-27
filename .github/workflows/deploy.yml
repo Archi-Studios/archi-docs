@@ -1,4 +1,4 @@
-name: Deploy BlockTale Docs to GitHub Pages
+name: Deploy ArchiStudios Docs to GitHub Pages
 
 on:
   push:

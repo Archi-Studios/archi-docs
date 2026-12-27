@@ -8,19 +8,19 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
     icon: 'rocket',
     en: {
       eyebrow: 'Getting Started',
-      title: 'Welcome to BlockTale Docs',
-      description: 'Official documentation, setup guides, configuration references, and API specs for BlockTale Studios plugins.',
+      title: 'Welcome to ArchiStudios Docs',
+      description: 'Official documentation, setup guides, configuration references, and API specs for ArchiStudios plugins.',
       blocks: [
         {
           type: 'p',
-          text: 'Welcome to the official BlockTale Studios documentation portal. Every configuration option, YAML layout key, permission node, and cross-server Redis schema for our Paper plugins is documented here.',
+          text: 'Welcome to the official ArchiStudios documentation portal. Every configuration option, YAML layout key, permission node, and cross-server Redis schema for our Paper plugins is documented here.',
         },
         {
           type: 'callout',
           variant: 'warning',
           title: 'Notice regarding leaked / nulled builds',
           body: [
-            'BlockTale Studios provides support **only to verified license holders**. Requests involving leaked or redistributed JAR files will receive no technical support.',
+            'ArchiStudios provides support **only to verified license holders**. Requests involving leaked or redistributed JAR files will receive no technical support.',
             'Unofficial builds often inject malicious code into `plugin.yml` hooks or Redis credentials. Always verify SHA-256 hashes from your official store download.',
           ],
         },
@@ -34,7 +34,7 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
           type: 'cards',
           items: [
             {
-              title: 'BlockTaleArena',
+              title: 'ArchiArena',
               badge: 'v1.0.0',
               description: 'Ranked 1v1 matchmaking with Modern RPG Dialog & Textured Chest UIs, animated 3D hero & rank sprites, Split VS intros, custom ELO tiers, SQLite/MySQL & Nexo export.',
               targetSlug: 'arena-overview',
@@ -92,19 +92,19 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
     },
     tr: {
       eyebrow: 'Başlangıç',
-      title: 'BlockTale Docs — Hoş Geldiniz',
-      description: 'BlockTale Studios eklentileri için resmi kurulum rehberleri, yapılandırma referansları, menü düzenleme ve API dokümantasyonu.',
+      title: 'ArchiStudios Docs — Hoş Geldiniz',
+      description: 'ArchiStudios eklentileri için resmi kurulum rehberleri, yapılandırma referansları, menü düzenleme ve API dokümantasyonu.',
       blocks: [
         {
           type: 'p',
-          text: 'BlockTale Studios resmi dokümantasyon portalına hoş geldiniz. Tüm Paper eklentilerimizin kurulum adımları, YAML ayar anahtarları, menü tasarım düzenleri, yetki düğümleri ve çoklu sunucu Redis şemaları burada yer alır.',
+          text: 'ArchiStudios resmi dokümantasyon portalına hoş geldiniz. Tüm Paper eklentilerimizin kurulum adımları, YAML ayar anahtarları, menü tasarım düzenleri, yetki düğümleri ve çoklu sunucu Redis şemaları burada yer alır.',
         },
         {
           type: 'callout',
           variant: 'warning',
           title: 'Kaçak / Sızdırılmış Eklenti Uyarısı',
           body: [
-            'BlockTale Studios **yalnızca lisanslı müşterilere** destek vermektedir. Leak / sızdırılmış dosyalarla ilgili destek talepleri reddedilir.',
+            'ArchiStudios **yalnızca lisanslı müşterilere** destek vermektedir. Leak / sızdırılmış dosyalarla ilgili destek talepleri reddedilir.',
             'Resmi mağaza dışından indirilen JAR dosyaları Redis şifrelerinizi veya sunucu verilerinizi çalan zararlı kodlar içerebilir. Yalnızca resmi indirme bağlantısını kullanın.',
           ],
         },
@@ -118,7 +118,7 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
           type: 'cards',
           items: [
             {
-              title: 'BlockTaleArena',
+              title: 'ArchiArena',
               badge: 'v1.0.0',
               description: 'Dereceli 1v1 eşleştirme, Modern RPG Dialog & Klasik Sandık arayüzü, animasyonlu 3D sınıf/lig modelleri, Split VS giriş ekranı, ELO basamakları, SQLite/MySQL ve Nexo dışa aktarımı.',
               targetSlug: 'arena-overview',

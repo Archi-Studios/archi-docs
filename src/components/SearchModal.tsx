@@ -167,7 +167,7 @@ export function SearchModal({ open, onClose, lang, onSelectPage }: SearchModalPr
             <span>↑↓ {lang === 'tr' ? 'Gezin' : 'Navigate'}</span>
             <span>↵ {lang === 'tr' ? 'Aç' : 'Open'}</span>
           </div>
-          <span>BlockTale Search</span>
+          <span>ArchiStudios Search</span>
         </div>
       </div>
     </div>

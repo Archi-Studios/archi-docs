@@ -4,8 +4,8 @@ export const RESOURCE_META: Record<DocResource, { en: string; tr: string; descEn
   all: {
     en: 'All Documentation',
     tr: 'Tüm Dokümantasyon',
-    descEn: 'Complete BlockTale plugin suite & guides',
-    descTr: 'Tüm BlockTale eklentileri ve kurulum rehberleri',
+    descEn: 'Complete ArchiStudios plugin suite & guides',
+    descTr: 'Tüm ArchiStudios eklentileri ve kurulum rehberleri',
   },
   merchantstalls: {
     en: 'MerchantStalls',
@@ -19,9 +19,9 @@ export const RESOURCE_META: Record<DocResource, { en: string; tr: string; descEn
     descEn: 'Multi-Server Sync & REST API',
     descTr: 'Çoklu Sunucu Senkronu & REST API',
   },
-  blocktalearena: {
-    en: 'BlockTaleArena',
-    tr: 'BlockTaleArena',
+  archiarena: {
+    en: 'ArchiArena',
+    tr: 'ArchiArena',
     descEn: 'Ranked 1v1 Duels, Classes & ELO UI',
     descTr: 'Dereceli 1v1 Düello, Sınıflar & ELO Arayüzü',
   },
@@ -58,10 +58,10 @@ export const SIDEBAR_GROUPS: SidebarGroup[] = [
     slugs: ['gb-overview', 'gb-install', 'gb-config', 'gb-api'],
   },
   {
-    key: 'blocktalearena',
-    resource: 'blocktalearena',
-    labelEn: 'BlockTaleArena',
-    labelTr: 'BlockTaleArena',
+    key: 'archiarena',
+    resource: 'archiarena',
+    labelEn: 'ArchiArena',
+    labelTr: 'ArchiArena',
     slugs: [
       'arena-overview',
       'arena-install',

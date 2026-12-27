@@ -214,7 +214,7 @@ export function ArenaShowcase({ uiLang }: ArenaShowcaseProps) {
             <div className="overflow-hidden rounded-lg border fd-border bg-[#0d1016]">
               <img
                 src={`${base}screenshots/${hubAnimated ? 'arena-hub.gif' : 'arena-hub.png'}`}
-                alt="BlockTaleArena Ranked 1v1 Hub"
+                alt="ArchiArena Ranked 1v1 Hub"
                 className="h-auto w-full object-contain"
               />
             </div>
@@ -456,7 +456,7 @@ export function ArenaShowcase({ uiLang }: ArenaShowcaseProps) {
             <div className="overflow-hidden rounded-lg border fd-border bg-[#0d1016]">
               <img
                 src={`${base}screenshots/${activeMatch ? activeMatch.file : 'arena-match.gif'}`}
-                alt={activeMatch ? activeMatch.labelEn : 'BlockTaleArena Matchmaking & Combat Flow'}
+                alt={activeMatch ? activeMatch.labelEn : 'ArchiArena Matchmaking & Combat Flow'}
                 className="h-auto w-full object-contain"
               />
             </div>
@@ -510,7 +510,7 @@ export function ArenaShowcase({ uiLang }: ArenaShowcaseProps) {
               <div className="overflow-hidden rounded-lg border fd-border bg-black">
                 <img
                   src={`${base}screenshots/arena-chest.png`}
-                  alt="BlockTaleArena Classic Textured Chest Menu"
+                  alt="ArchiArena Classic Textured Chest Menu"
                   className="h-auto w-full object-contain"
                 />
               </div>

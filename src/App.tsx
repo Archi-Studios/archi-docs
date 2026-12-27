@@ -32,7 +32,7 @@ const DEFAULT_SLUG_FOR_RESOURCE: Record<DocResource, string> = {
   all: 'welcome',
   merchantstalls: 'ms-overview',
   ghostbridge: 'gb-overview',
-  blocktalearena: 'arena-overview',
+  archiarena: 'arena-overview',
 };
 
 function readInitialSlug(): string {
@@ -45,7 +45,7 @@ function readInitialSlug(): string {
 }
 
 function readInitialLang(): Lang {
-  const saved = window.localStorage.getItem('blocktale-docs-lang');
+  const saved = window.localStorage.getItem('archistudios-docs-lang');
   if (saved === 'tr' || saved === 'en') {
     return saved;
   }
@@ -53,7 +53,7 @@ function readInitialLang(): Lang {
 }
 
 function readInitialTheme(): Theme {
-  const saved = window.localStorage.getItem('blocktale-docs-theme');
+  const saved = window.localStorage.getItem('archistudios-docs-theme');
   if (saved === 'dark' || saved === 'light') {
     return saved;
   }
@@ -87,16 +87,16 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
-    window.localStorage.setItem('blocktale-docs-theme', theme);
+    window.localStorage.setItem('archistudios-docs-theme', theme);
   }, [theme]);
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    window.localStorage.setItem('blocktale-docs-lang', lang);
+    window.localStorage.setItem('archistudios-docs-lang', lang);
   }, [lang]);
 
   useEffect(() => {
-    document.title = `${content.title} — BlockTale Docs`;
+    document.title = `${content.title} — ArchiStudios Docs`;
   }, [content.title]);
 
   useEffect(() => {
@@ -219,7 +219,7 @@ export function App() {
                     name={
                       resourceFilter === 'merchantstalls'
                         ? 'store'
-                        : resourceFilter === 'blocktalearena'
+                        : resourceFilter === 'archiarena'
                           ? 'swords'
                           : 'network'
                     }
@@ -245,7 +245,7 @@ export function App() {
 
           {resourceMenuOpen ? (
             <div className="absolute right-0 left-0 z-40 mt-1.5 overflow-hidden rounded-xl border fd-border bg-[var(--fd-popover)] p-1 shadow-xl">
-              {(['all', 'merchantstalls', 'ghostbridge', 'blocktalearena'] as DocResource[]).map((res) => {
+              {(['all', 'merchantstalls', 'ghostbridge', 'archiarena'] as DocResource[]).map((res) => {
                 const isSelected = res === resourceFilter;
                 return (
                   <button
@@ -262,7 +262,7 @@ export function App() {
                       <Layers className="size-3.5 shrink-0" />
                     ) : (
                       <DocIcon
-                        name={res === 'merchantstalls' ? 'store' : res === 'blocktalearena' ? 'swords' : 'network'}
+                        name={res === 'merchantstalls' ? 'store' : res === 'archiarena' ? 'swords' : 'network'}
                         className="size-3.5 shrink-0"
                       />
                     )}
@@ -328,7 +328,7 @@ export function App() {
 
       <div className="border-t fd-border px-4 py-3 text-[11px] text-[var(--fd-muted-foreground)]">
         <div className="flex items-center justify-between">
-          <span className="font-medium text-[var(--fd-foreground)]">BlockTale Suite</span>
+          <span className="font-medium text-[var(--fd-foreground)]">ArchiStudios Suite</span>
           <span className="rounded border fd-border bg-[var(--fd-muted)] px-1.5 py-0.5 font-mono text-[10px]">
             1.21.11+
           </span>
@@ -366,11 +366,11 @@ export function App() {
               >
                 <img
                   src={`${import.meta.env.BASE_URL}logo.png`}
-                  alt="BlockTale Logo"
+                  alt="ArchiStudios Logo"
                   className="size-7 rounded-md object-contain"
                 />
                 <span className="font-display text-base font-bold tracking-tight text-[var(--fd-foreground)]">
-                  BlockTale
+                  ArchiStudios
                 </span>
                 <span className="hidden rounded-md border fd-border bg-[var(--fd-muted)] px-1.5 py-0.5 text-[11px] font-medium text-[var(--fd-muted-foreground)] sm:inline-block">
                   Docs
@@ -380,7 +380,7 @@ export function App() {
               <div className="hidden h-5 w-px bg-[var(--fd-border)] md:block" />
 
               <nav className="hidden items-center gap-1 md:flex">
-                {(['all', 'merchantstalls', 'ghostbridge', 'blocktalearena'] as DocResource[]).map((res) => {
+                {(['all', 'merchantstalls', 'ghostbridge', 'archiarena'] as DocResource[]).map((res) => {
                   const selected = resourceFilter === res;
                   return (
                     <button
@@ -503,7 +503,7 @@ export function App() {
 
           <article className="mx-auto max-w-3xl px-5 py-8 md:px-10 md:py-10">
             <div className="mb-3 flex items-center gap-2 text-xs font-medium text-[var(--fd-primary)]">
-              <span>BlockTale</span>
+              <span>ArchiStudios</span>
               <span className="text-[var(--fd-muted-foreground)]">/</span>
               <span className="text-[var(--fd-muted-foreground)]">
                 {RESOURCE_META[activePage.resource][lang]}
@@ -639,8 +639,8 @@ export function App() {
           >
             <div className="flex h-[var(--fd-header-h)] items-center justify-between border-b fd-border px-4">
               <div className="flex items-center gap-2">
-                <img src={`${import.meta.env.BASE_URL}logo.png`} alt="BlockTale Logo" className="size-6 rounded object-contain" />
-                <span className="font-display text-sm font-bold">BlockTale Docs</span>
+                <img src={`${import.meta.env.BASE_URL}logo.png`} alt="ArchiStudios Logo" className="size-6 rounded object-contain" />
+                <span className="font-display text-sm font-bold">ArchiStudios Docs</span>
               </div>
               <button
                 type="button"
