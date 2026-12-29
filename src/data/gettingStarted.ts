@@ -34,7 +34,7 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
           type: 'cards',
           items: [
             {
-              title: 'ArchiArena',
+              title: 'MineArena',
               badge: 'v1.0.0',
               description: 'Ranked 1v1 matchmaking with Modern RPG Dialog & Textured Chest UIs, animated 3D hero & rank sprites, Split VS intros, custom ELO tiers, SQLite/MySQL & Nexo export.',
               targetSlug: 'arena-overview',
@@ -118,7 +118,7 @@ export const GETTING_STARTED_DOCS: DocPage[] = [
           type: 'cards',
           items: [
             {
-              title: 'ArchiArena',
+              title: 'MineArena',
               badge: 'v1.0.0',
               description: 'Dereceli 1v1 eşleştirme, Modern RPG Dialog & Klasik Sandık arayüzü, animasyonlu 3D sınıf/lig modelleri, Split VS giriş ekranı, ELO basamakları, SQLite/MySQL ve Nexo dışa aktarımı.',
               targetSlug: 'arena-overview',

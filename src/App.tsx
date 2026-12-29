@@ -32,7 +32,7 @@ const DEFAULT_SLUG_FOR_RESOURCE: Record<DocResource, string> = {
   all: 'welcome',
   merchantstalls: 'ms-overview',
   ghostbridge: 'gb-overview',
-  archiarena: 'arena-overview',
+  minearena: 'arena-overview',
 };
 
 function readInitialSlug(): string {
@@ -219,7 +219,7 @@ export function App() {
                     name={
                       resourceFilter === 'merchantstalls'
                         ? 'store'
-                        : resourceFilter === 'archiarena'
+                        : resourceFilter === 'minearena'
                           ? 'swords'
                           : 'network'
                     }
@@ -245,7 +245,7 @@ export function App() {
 
           {resourceMenuOpen ? (
             <div className="absolute right-0 left-0 z-40 mt-1.5 overflow-hidden rounded-xl border fd-border bg-[var(--fd-popover)] p-1 shadow-xl">
-              {(['all', 'merchantstalls', 'ghostbridge', 'archiarena'] as DocResource[]).map((res) => {
+              {(['all', 'merchantstalls', 'ghostbridge', 'minearena'] as DocResource[]).map((res) => {
                 const isSelected = res === resourceFilter;
                 return (
                   <button
@@ -262,7 +262,7 @@ export function App() {
                       <Layers className="size-3.5 shrink-0" />
                     ) : (
                       <DocIcon
-                        name={res === 'merchantstalls' ? 'store' : res === 'archiarena' ? 'swords' : 'network'}
+                        name={res === 'merchantstalls' ? 'store' : res === 'minearena' ? 'swords' : 'network'}
                         className="size-3.5 shrink-0"
                       />
                     )}
@@ -380,7 +380,7 @@ export function App() {
               <div className="hidden h-5 w-px bg-[var(--fd-border)] md:block" />
 
               <nav className="hidden items-center gap-1 md:flex">
-                {(['all', 'merchantstalls', 'ghostbridge', 'archiarena'] as DocResource[]).map((res) => {
+                {(['all', 'merchantstalls', 'ghostbridge', 'minearena'] as DocResource[]).map((res) => {
                   const selected = resourceFilter === res;
                   return (
                     <button

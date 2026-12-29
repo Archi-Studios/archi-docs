@@ -143,7 +143,7 @@ export function pageToMarkdown(page: DocPage, lang: Lang): string {
         lines.push('*[Interactive UI & Resource Pack Showcase]*', '');
         break;
       case 'arena-showcase':
-        lines.push('*[Interactive ArchiArena In-Game Showcase]*', '');
+        lines.push('*[Interactive MineArena In-Game Showcase]*', '');
         break;
     }
   }
@@ -202,7 +202,7 @@ function extractBlockSearchText(blocks: Block[]): string {
         parts.push('Classic Chest UI Modern Wide Menu Dialog 1.21.4 Legacy Resource Pack');
         break;
       case 'arena-showcase':
-        parts.push('ArchiArena RPG Hub 3D Classes Mender Mage Warrior Ranger Own Gear ELO Ranks Silver Gold Platinum Diamond Crimson Master Grandmaster Split VS Bossbar Victory 1.21.4 Chest UI');
+        parts.push('MineArena RPG Hub 3D Classes Mender Mage Warrior Ranger Own Gear ELO Ranks Silver Gold Platinum Diamond Crimson Master Grandmaster Split VS Bossbar Victory 1.21.4 Chest UI');
         break;
     }
   }

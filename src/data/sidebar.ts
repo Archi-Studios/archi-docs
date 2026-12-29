@@ -19,9 +19,9 @@ export const RESOURCE_META: Record<DocResource, { en: string; tr: string; descEn
     descEn: 'Multi-Server Sync & REST API',
     descTr: 'Çoklu Sunucu Senkronu & REST API',
   },
-  archiarena: {
-    en: 'ArchiArena',
-    tr: 'ArchiArena',
+  minearena: {
+    en: 'MineArena',
+    tr: 'MineArena',
     descEn: 'Ranked 1v1 Duels, Classes & ELO UI',
     descTr: 'Dereceli 1v1 Düello, Sınıflar & ELO Arayüzü',
   },
@@ -58,10 +58,10 @@ export const SIDEBAR_GROUPS: SidebarGroup[] = [
     slugs: ['gb-overview', 'gb-install', 'gb-config', 'gb-api'],
   },
   {
-    key: 'archiarena',
-    resource: 'archiarena',
-    labelEn: 'ArchiArena',
-    labelTr: 'ArchiArena',
+    key: 'minearena',
+    resource: 'minearena',
+    labelEn: 'MineArena',
+    labelTr: 'MineArena',
     slugs: [
       'arena-overview',
       'arena-install',

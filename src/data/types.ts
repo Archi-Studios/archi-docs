@@ -1,6 +1,6 @@
 export type Lang = 'en' | 'tr';
 
-export type DocResource = 'all' | 'merchantstalls' | 'ghostbridge' | 'archiarena';
+export type DocResource = 'all' | 'merchantstalls' | 'ghostbridge' | 'minearena';
 
 export interface GalleryItem {
   src: string;
